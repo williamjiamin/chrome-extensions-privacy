@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CTE Pulse: privacy policy</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;color:#1c1e21;background:#fff}table{border-collapse:collapse;display:block;overflow-x:auto}td{border:1px solid #ccc;padding:4px 8px;vertical-align:top}a{color:#1a56db}code{background:#f2f3f5;padding:0 3px}@media(prefers-color-scheme:dark){body{background:#16181c;color:#e6e7e9}a{color:#8ab4f8}code{background:#2a2d33}}</style></head><body>
+<h1>Privacy Policy: CTE Pulse</h1>
+<p><strong>Last updated:</strong> 2026-12-22 (version 1.5.0)</p>
+<p>CTE Pulse is the browser companion to Creator Trend Engine (creatortrendengine.com). This policy
+describes exactly what the extension reads, stores and sends.</p>
+<h2>What the extension reads on the pages you visit</h2>
+<ul>
+<li><strong>x.com and pro.x.com:</strong> tweet metrics (views, likes, reposts, replies, bookmarks, post time)
+  from the responses X's own website already loads, to draw trend-score badges and the
+  leaderboard. The text and author handle of a tweet are read only when you click the CTE or Draft
+  button on that tweet.</li>
+<li><strong>x.com notifications:</strong> reply, quote and mention entries addressed to your account (the other
+  account's handle, a short text snippet and the post link) are recorded for the engagement inbox.</li>
+<li><strong>linkedin.com feed and bsky.app:</strong> post text and author name are read only when you click the
+  "Compose in CTE" button on a post.</li>
+</ul>
+<h2>What is stored in your browser</h2>
+<p><code>chrome.storage.sync</code> (synchronised by Chrome between your signed-in profiles): display settings,
+thresholds, feature switches and prompt choices.</p>
+<p><code>chrome.storage.local</code> (this profile only): leaderboard position and size, the active thread
+queue while you publish, up to 200 engagement-inbox entries, CRM notes you type, the Creator Trend
+Engine API token you paste into the popup (if any), and request headers that X's website uses for
+its own Grok feature (kept so the AI-reply helper can call that feature in your session).</p>
+<p>Uninstalling the extension deletes all of it.</p>
+<h2>What is sent, and to whom</h2>
+<ul>
+<li><strong>Creator Trend Engine (creatortrendengine.com), the developer's service:</strong></li>
+<li>when you open the popup: your existing creatortrendengine.com session cookie is used to read
+    your plan and usage; public daily hooks and trends are fetched;</li>
+<li>when you click CTE / Compose: the post text, author handle and link are put in the URL of the
+    compose page that opens in a new tab;</li>
+<li>when you click Draft on a tweet and have saved an API token: the tweet text and handle are sent
+    to your Creator Trend Engine drafts;</li>
+<li>only if you turn on <strong>Inbox sync</strong> and have saved an API token: engagement-inbox entries (type,
+    the other account's display name, snippet, post link) are sent to your Creator Trend Engine
+    inbox;</li>
+<li>the popup's CRM panel reads and writes the notes you keep there.
+  Creator Trend Engine's own privacy policy on creatortrendengine.com covers that data.</li>
+<li><strong>X (x.com, grok.x.com, abs.twimg.com):</strong> only requests your own X session would make anyway:
+  the AI-reply helper sends the selected tweet and prompt to X's Grok feature when you ask for
+  reply suggestions, and the thread publisher fills X's composer, where you press Post yourself.</li>
+<li>Nothing is sent to any other server. There is no advertising, analytics or tracking code.</li>
+</ul>
+<h2>Chrome Web Store Limited Use</h2>
+<p>The use of information received from Chrome extension APIs adheres to the Chrome Web Store User
+Data Policy, including the Limited Use requirements. Data is used only to provide the features
+above. It is not sold, not used for advertising, not transferred except as described above, and
+not used to determine creditworthiness or for lending.</p>
+<h2>Your controls</h2>
+<p>Turn individual features off in the popup; leave Inbox sync off (the default) to keep the
+engagement inbox local; clear the API token field to stop all token-based requests; uninstall to
+remove all stored data.</p>
+<h2>Open source</h2>
+<p>The trend-score engine is derived from the MIT-licensed x-viral-monitor project; its licence ships inside the extension.</p>
+<h2>Contact</h2>
+<p>Privacy questions: email the developer address shown on this extension's Chrome Web Store page, or use its Support tab. Please do not include passwords or other sensitive data.</p>
+</body></html>
