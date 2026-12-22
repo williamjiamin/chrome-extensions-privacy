@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KoeLens: privacy policy</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px 16px;color:#1c1e21;background:#fff}table{border-collapse:collapse;display:block;overflow-x:auto}td{border:1px solid #ccc;padding:4px 8px;vertical-align:top}a{color:#1a56db}code{background:#f2f3f5;padding:0 3px}@media(prefers-color-scheme:dark){body{background:#16181c;color:#e6e7e9}a{color:#8ab4f8}code{background:#2a2d33}}</style></head><body>
+<h1>KoeLens privacy policy</h1>
+<p><strong>Effective date: December 22, 2026 (version 0.3.1)</strong></p>
+<p>KoeLens is a Chrome extension that creates interactive Japanese learning captions from audio in a browser tab selected by the user or from a microphone the user explicitly enables.</p>
+<h2>Data the extension handles</h2>
+<p>KoeLens handles audio playing in the tab the user explicitly chooses to transcribe or audio from a microphone enabled through the browser's consent prompt. It also handles the resulting transcript, words the user saves, extension settings, timestamps, and—for tab sessions—the selected tab's title and URL needed to retain learning context.</p>
+<p>If the user enables YouTube dual subtitles, the extension reads caption cues from the YouTube player's own timedtext request or from on-screen caption DOM on youtube.com. Those cues stay on the device.</p>
+<p>If the user opts in to SimpleLITS lessons, only the selected dictionary lemma is requested from https://dict.simplelits.com. Readings, captions, and audio are not sent.</p>
+<p>This version does not offer a purchase and does not contact a payment provider. This policy will be updated before anything is sold.</p>
+<p>Optional AnkiConnect push sends selected notebook fields only to Anki on this computer at http://127.0.0.1:8765 after the user enables that permission.</p>
+<h2>How data is used</h2>
+<p>Captured audio is used only to generate the transcript requested by the user. Microphone access begins only after the user selects Microphone, presses Start, and grants browser permission. Transcripts, saved vocabulary, source context, and preferences are used only to provide KoeLens's Japanese listening and study features.</p>
+<h2>Local processing and storage</h2>
+<p>Default live mode uses Chrome's native speech-recognition API with local processing explicitly required. It does not fall back to cloud recognition. Optional legacy mode uses Whisper through WebGPU or WebAssembly. Audio is kept in temporary memory while processed and is not saved by KoeLens. Audio is not uploaded to KoeLens or a transcription service.</p>
+<p>Transcripts, vocabulary cards, source titles and URLs, timestamps, and preferences are stored locally using Chrome extension storage. KoeLens has no user account system and does not synchronize this data to a developer-operated server. Users can delete learning data from KoeLens settings or by removing the extension.</p>
+<h2>Network requests</h2>
+<p>On first use, native mode asks Chrome to install Japanese and English compatibility speech packs. Chrome manages these downloads and its native recognizer. Legacy Whisper Tiny is packaged with KoeLens and requires no model request. If the user selects Whisper Base, its model data downloads from Hugging Face over HTTPS and is cached. Model downloads do not include captured audio, transcripts, browsing URLs, saved vocabulary, or learning data. Model providers may receive ordinary request metadata such as IP addresses under their own privacy policies.</p>
+<p>Optional Chrome Translator / Language Detector APIs run on-device when the browser exposes them. There is no cloud translation fallback.</p>
+<p>KoeLens does not include analytics, advertising, tracking pixels, crash-reporting services, or remotely hosted executable code.</p>
+<h2>Sharing and selling</h2>
+<p>KoeLens does not sell personal data or transmit captured audio, transcripts, vocabulary, browsing activity, or personal communications to its developer, advertisers, or data brokers. Expected model-download requests are described above.</p>
+<h2>Data retention and deletion</h2>
+<p>Audio buffers are discarded after local transcription. Local transcripts are limited. Saved vocabulary remains until the user removes individual cards, deletes all learning data in settings, clears extension storage, or uninstalls the extension.</p>
+<h2>Limited Use disclosure</h2>
+<p>The use of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. Data obtained through extension permissions is used only to provide or improve KoeLens's disclosed single purpose and is not used for advertising, creditworthiness, lending, or unrelated purposes. Humans are not permitted to read user data because KoeLens does not transmit that data to the developer.</p>
+<h2>Security</h2>
+<p>External model files are requested over HTTPS. Executable extension code is packaged with the extension and constrained by Manifest V3 content-security policy. Users should keep Chrome updated to receive current browser security protections.</p>
+<h2>Changes</h2>
+<p>Material changes to data practices will be disclosed before the updated extension collects or uses data in a new way.</p>
+<h2>Contact</h2>
+<p>Questions about this policy can be sent through the support tab of KoeLens's Chrome Web Store listing.</p>
+</body></html>
